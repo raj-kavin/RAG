@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+python-multipart
+openai
+pydantic
+python-dotenv
+aiofiles
+pypdf
+sentence-transformers
+chromadb
+langchain
+langchain-community
+
